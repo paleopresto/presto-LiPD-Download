@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 
-TEMPLATE_REPO = "https://github.com/DaveEdge1/lipd-downloads"
+TEMPLATE_REPO = "https://github.com/paleopresto/presto-LiPD-Download"
 PRESTO_URL = "https://paleopresto.com"
 LIPDVERSE_URL = "https://lipdverse.org"
 
