@@ -32,7 +32,7 @@ jobs:
       #   2. lipd_query_json input      — manual workflow_dispatch
       #
       # If neither is present, this is almost certainly the initial scaffold
-      # commit during template-repo creation: the PReSto server may commit
+      # commit during template-repo creation: the Presto server may commit
       # other files first and follow with a second commit that adds
       # query_params.json. We skip the rest of the job with success — the
       # follow-up push will fire a working run a few seconds later.

@@ -120,7 +120,7 @@ jobs:
         run: |
           mkdir -p ./bundle/inputs
           # cleaning_report.json and README_NOTES.md are optional — they
-          # only exist when PReSto's cleaning app or an author has
+          # only exist when Presto's cleaning app or an author has
           # provided them.
           for f in cleaning_report.json README.md README_NOTES.md; do
             [ -f "$f" ] && cp "$f" ./bundle/inputs/
@@ -160,7 +160,7 @@ jobs:
 
           CLEAN_LINE=""
           if [ -f ./bundle/inputs/cleaning_report.json ]; then
-            CLEAN_LINE="- \`cleaning_report.json\` — per-record decisions from PReSto's data-cleaning app"$'\n'
+            CLEAN_LINE="- \`cleaning_report.json\` — per-record decisions from Presto's data-cleaning app"$'\n'
           fi
           NOTES_LINE=""
           if [ -f ./bundle/inputs/README_NOTES.md ]; then
